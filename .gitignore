@@ -1,0 +1,8 @@
+<CodeBlock language="gitignore" editable>
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+</CodeBlock>
